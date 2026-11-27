@@ -1,0 +1,26 @@
+/* animacao.css - CSS dos cards, separado do HTML (versão para estudo) */
+
+/* Página */
+body { margin: 0; padding: 24px; background: #0d1117; color: #f0f6fc; font-family: Segoe UI, Arial, sans-serif; }
+h2 { text-align: center; font-size: 16px; font-weight: 600; margin: 20px 0 8px; }
+.linha { display: flex; justify-content: center; gap: 6px; max-width: 900px; margin: 0 auto; }
+.linha svg { flex: 0 1 32%; width: 32%; min-width: 0; height: auto; }
+
+/* Luz que percorre a borda do card */
+.run { animation: run 3.5s linear infinite; }
+@keyframes run {
+  from { stroke-dashoffset: 0; }
+  to   { stroke-dashoffset: -100; }
+}
+
+/* Brilho que pulsa em volta do card */
+.pulse { animation: pulse 3s ease-in-out infinite; }
+@keyframes pulse {
+  0%, 100% { opacity: .12; }
+  50%      { opacity: .45; }
+}
+
+/* Quem desativou animações no sistema vê o card parado */
+@media (prefers-reduced-motion: reduce) {
+  .run, .pulse { animation: none; }
+}
