@@ -14,17 +14,17 @@ Estudante de **Ciência da Computação** apaixonado por tecnologia, em constant
 **Front-end**
 
 <p align="center">
-  <img src="assets/html.svg" alt="HTML" width="32%" />
-  <img src="assets/css.svg" alt="CSS" width="32%" />
-  <img src="assets/javascript.svg" alt="JavaScript" width="32%" />
+  <img src="https://github.com/MuriloTrujillo/MuriloTrujillo/edit/main/README.md" alt="HTML" width="32%" />
+  <img src="https://github.com/MuriloTrujillo/MuriloTrujillo/edit/main/README.md" alt="CSS" width="32%" />
+  <img src="https://github.com/MuriloTrujillo/MuriloTrujillo/edit/main/README.md" alt="JavaScript" width="32%" />
 </p>
 
 **Outras linguagens**
 
 <p align="center">
-  <img src="assets/python.svg" alt="Python" width="32%" />
-  <img src="assets/java.svg" alt="Java" width="32%" />
-  <img src="assets/sql.svg" alt="SQL" width="32%" />
+  <img src="https://github.com/MuriloTrujillo/MuriloTrujillo/edit/main/README.md" alt="Python" width="32%" />
+  <img src="https://github.com/MuriloTrujillo/MuriloTrujillo/edit/main/README.md" alt="Java" width="32%" />
+  <img src="https://github.com/MuriloTrujillo/MuriloTrujillo/edit/main/README.md" alt="SQL" width="32%" />
 </p>
 
 **Ferramentas**
